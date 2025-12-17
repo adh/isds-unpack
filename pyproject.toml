@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "isds-unpack"
+version = "0.1.0"
+description = "A tool to extract contents from ISDS ZFO files."
+authors = [
+    { name = "Ales Hakl", email = "ales@hakl.net" }
+]
+dependencies = [
+    "asn1crypto",
+    "lxml",
+    "click",
+]
